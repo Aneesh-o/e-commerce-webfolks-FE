@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+body {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.input-style {
+  width: 100%;
+  padding: 14px 16px;
+  background: rgba(245, 240, 232, 0.03);
+  border: 1px solid rgba(245, 240, 232, 0.1);
+  color: #f5f0e8;
+  font-size: 14px;
+  outline: none;
+  font-family: Georgia, serif;
+  box-sizing: border-box;
+}
+
+.button-style {
+  padding: 16px 24px;
+  background: linear-gradient(135deg, #d4af37 0%, #b8962e 100%);
+  border: none;
+  color: #0a0a0a;
+  font-size: 12px;
+  letter-spacing: 0.25em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  font-family: Georgia, serif;
+}
